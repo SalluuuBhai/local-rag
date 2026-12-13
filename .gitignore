@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local data: your PDFs and the generated index stay on your machine
+data/index.json
+data/index.tmp
+data/pdfs/*.pdf
